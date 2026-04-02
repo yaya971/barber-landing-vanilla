@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr" id="html-root">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O Barbeiro Lisboeta | Premium Barber Shop in Lisbon</title>
+    <meta name="description" content="Experience premium grooming at O Barbeiro Lisboeta. Exceptional haircuts, beard trims, and hot towel shaves in the heart of Lisbon." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">
+          O Barbeiro <span class="logo-accent">Lisboeta</span>
+        </a>
+        <div class="nav-links">
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#about" data-i18n="nav.about">Notre Artisanat</a>
+          <a href="#contact" data-i18n="nav.location">Localisation</a>
+          <div class="lang-switcher">
+            <select id="lang-select" aria-label="Choisir la langue">
+              <option value="fr">FR</option>
+              <option value="en">EN</option>
+              <option value="pt">PT</option>
+            </select>
+          </div>
+          <button class="btn btn-outline" data-i18n="nav.book" id="nav-book-btn">Réserver</button>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+          <p class="subtitle fade-in" data-i18n="hero.subtitle">Dép. 2024 &bull; LISBONNE, PT</p>
+          <h1 class="fade-in tilt" data-i18n="hero.title">L'Art Genuin du<br/><span class="gold-text">Soin Masculin</span></h1>
+          <p class="hero-desc fade-in" data-i18n="hero.desc">Où l'héritage classique portugais rencontre le luxe moderne. Élevez votre style au cœur de notre magnifique ville.</p>
+          <div class="hero-actions fade-in">
+            <button class="btn btn-primary" data-i18n="hero.book" id="hero-book-btn">Prendre Rendez-vous</button>
+            <a href="#services" class="btn btn-secondary" data-i18n="hero.explore">Découvrir</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="services" id="services">
+        <div class="container fade-in-scroll">
+          <div class="section-header text-center">
+            <h2 class="title text-xxl" data-i18n="services.title">Nos Services</h2>
+            <div class="divider"></div>
+            <p data-i18n="services.subtitle">La précision magistrale dans chaque coupe et rasage.</p>
+          </div>
+          
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-header">
+                <h3 data-i18n="services.cut.title">Coupe Executive</h3>
+                <span class="price">&euro;35</span>
+              </div>
+              <p data-i18n="services.cut.desc">Une consultation sur-mesure, coupe de précision, lavage et finition premium.</p>
+            </div>
+            
+            <div class="service-card">
+              <div class="service-header">
+                <h3 data-i18n="services.shave.title">Rasage Serviette Chaude</h3>
+                <span class="price">&euro;30</span>
+              </div>
+              <p data-i18n="services.shave.desc">Rasage classique au coupe-choux avec huiles essentielles, serviettes chaudes et massage.</p>
+            </div>
+            
+            <div class="service-card">
+              <div class="service-header">
+                <h3 data-i18n="services.beard.title">Sculpture de Barbe</h3>
+                <span class="price">&euro;25</span>
+              </div>
+              <p data-i18n="services.beard.desc">Délimitation et taille experte de la barbe, finition à l'huile nourrissante premium.</p>
+            </div>
+            
+            <div class="service-card premium-card">
+              <div class="premium-badge" data-i18n="services.premium.badge">La Signature</div>
+              <div class="service-header">
+                <h3 data-i18n="services.premium.title">L'Expérience Lisboeta</h3>
+                <span class="price">&euro;60</span>
+              </div>
+              <p data-i18n="services.premium.desc">Le package ultime. Comprend Coupe Executive et Rasage Serviette Chaude avec boisson offerte.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section class="about" id="about">
+        <div class="container container-flex">
+          <div class="about-content fade-in-scroll">
+            <h2 class="title text-xxl" data-i18n="about.title">Maîtriser l'Artisanat</h2>
+            <div class="divider align-left"></div>
+            <p class="lead-text" data-i18n="about.lead">Chez O Barbeiro Lisboeta, nous pensons qu'une coupe n'est pas qu'une routine—c'est une expérience de relaxation raffinée.</p>
+            <p data-i18n="about.desc">Inspirés par les barbiers traditionnels de l'ancienne Lisbonne, nous mêlons techniques classiques et style moderne pour offrir un niveau de service sans compromis. Chaque détail de notre salon est pensé pour vous faire sentir exceptionnel.</p>
+            <button class="btn btn-outline" style="margin-top: 2rem;" data-i18n="about.book" id="about-book-btn">Réserver une place</button>
+          </div>
+          <div class="about-image-wrapper fade-in-scroll">
+            <img src="/service.png" alt="Barber expertly shaving a client" class="about-image" />
+            <div class="image-accent"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA (Call to Action) -->
+      <section class="cta" id="cta">
+        <div class="cta-overlay"></div>
+        <div class="container text-center zoom-in-scroll">
+          <h2 class="title text-xxl" style="color: var(--color-white)" data-i18n="cta.title">Prêt pour votre meilleur look ?</h2>
+          <p data-i18n="cta.desc">Réservez votre créneau et découvrez l'excellence.</p>
+          <button class="btn btn-primary btn-large" id="cta-book-btn" data-i18n="cta.button">Réserver Votre Séance</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo">
+              O Barbeiro <span class="logo-accent">Lisboeta</span>
+            </a>
+            <p data-i18n="footer.desc">Services de barbier premium pour le gentleman moderne, au cœur historique de Lisbonne.</p>
+          </div>
+          
+          <div class="footer-contact">
+            <h4 data-i18n="footer.find">Nous Trouver</h4>
+            <p>Rua Augusta, 123</p>
+            <p>1100-053 Lisbonne, Portugal</p>
+            <p class="accent-text mt-1">+351 912 345 678</p>
+            <a href="mailto:hello@barbeirolisboeta.pt" class="accent-link">hello@barbeirolisboeta.pt</a>
+          </div>
+          
+          <div class="footer-hours">
+            <h4 data-i18n="footer.hours.title">Horaires</h4>
+            <ul class="hours-list">
+              <li><span data-i18n="footer.hours.week">Lun - Ven :</span> 10:00 - 20:00</li>
+              <li><span data-i18n="footer.hours.sat">Samedi :</span> 09:00 - 18:00</li>
+              <li><span data-i18n="footer.hours.sun">Dimanche :</span> <span data-i18n="footer.hours.closed">Fermé</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-i18n="footer.rights">&copy; 2024 O Barbeiro Lisboeta. Tous droits réservés.</p>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Booking Modal (Hidden by Default) -->
+    <div id="booking-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" id="close-modal">&times;</span>
+        <div class="modal-header">
+          <h2 class="title" data-i18n="modal.title">Réservez votre séance</h2>
+          <p data-i18n="modal.subtitle">Remplissez les informations ci-dessous, nous vous enverrons un SMS et un e-mail de confirmation.</p>
+        </div>
+        
+        <form id="booking-form" class="booking-form">
+          <div class="form-group">
+            <label for="name" data-i18n="modal.form.name">Nom & Prénom</label>
+            <input type="text" id="name" name="name" required placeholder="Ex: João Silva">
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="modal.form.email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="joao@example.com">
+          </div>
+          <div class="form-group">
+            <label for="phone" data-i18n="modal.form.phone">Numéro de Téléphone</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+351 912 345 678">
+          </div>
+          <div class="form-group">
+            <label for="service" data-i18n="modal.form.service">Service Souhaité</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected data-i18n="modal.form.service.placeholder">-- Choisir un service --</option>
+              <option value="Executive Haircut" data-i18n="services.cut.title">Coupe Executive</option>
+              <option value="Hot Towel Shave" data-i18n="services.shave.title">Rasage Serviette Chaude</option>
+              <option value="Beard Sculpting" data-i18n="services.beard.title">Sculpture de Barbe</option>
+              <option value="The Lisboeta Experience" data-i18n="services.premium.title">L'Expérience Lisboeta</option>
+            </select>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="date" data-i18n="modal.form.date">Date Privilégiée</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time" data-i18n="modal.form.time">Heure</label>
+              <input type="time" id="time" name="time" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn" data-i18n="modal.form.submit">Confirmer la Réservation</button>
+        </form>
+        
+        <div id="form-success" class="form-success" style="display:none;">
+          <h3 class="gold-text tilt" data-i18n="modal.success.title">Réservation Confirmée !</h3>
+          <p data-i18n="modal.success.desc">Vos détails ont été envoyés avec succès. Vous recevrez très bientôt une confirmation automatisée.</p>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
